@@ -14,7 +14,7 @@ class ArabicInstructionDataset(Dataset):
         self.return_tensors = DatasetConfig["RETURN_TENSORS"]
         self.pad_token_id = DatasetConfig["PAD_TOKEN_ID"]
 
-        # Debug first few samples
+        # Debug the first few samples
         logger.info(f"Dataset initialized with {len(self.data)} samples")
         logger.info(f"Config - MAX_LENGTH: {self.max_length}, PADDING: {self.padding}")
 
